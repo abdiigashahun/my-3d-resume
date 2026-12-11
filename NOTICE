@@ -1,0 +1,27 @@
+# NOTICE — Licenses and content
+
+This repository is a personal 3D résumé. The **source code** that builds the
+scene (React Three Fiber setup, components, scroll-driven portrait card,
+post-processing, etc.) is licensed under the MIT License — see `LICENSE`.
+
+## Personal content and assets
+
+The personal content and assets in this repository — the name and biography of
+Abdi Gashahun, the résumé data, project descriptions, social links, and the
+portrait photograph supplied for this site — are © 2026 Abdi Gashahun. They are
+**not** covered by the MIT License and may not be reused, redistributed, or
+repurposed without permission. If you fork the code, replace them with your own.
+
+## Third-party assets — verify their own licenses before reuse
+
+These are not the author's to sublicense; confirm each source's terms before
+redistributing:
+
+- **Fonts** — `web/public/fonts/` Cormorant Upright and Mansalva (Google Fonts,
+  SIL Open Font License). Bundled per the OFL; keep their licenses if you ship
+  them.
+
+## Credit
+
+Built from the open-source **sen-3d-resume** (MIT):
+<https://github.com/dayinji/sen-3d-resume>
